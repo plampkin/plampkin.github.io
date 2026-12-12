@@ -3,6 +3,14 @@
 # a block and editing the fields.
 
 - year: 2026
+  title: "Polyazabicyclobutanes: Thermally Adaptable and Photochemically Deconstructable Materials"
+  venue: "Journal of the American Chemical Society <strong>2026</strong>, Article ASAP"
+  authors: "<strong>P. P. Lampkin</strong>, P. Bianchi, K. A. Stewart, T. D. Sparks, M. S. Sigman, J. J. Lessard"
+  links:
+    - label: Article
+      url: "https://doi.org/10.1021/jacs.6c17152"
+
+- year: 2026
   title: "Bifunctional Catalysis of a Crossed Aldol Condensation by Diamines: Impact of Tether Composition and Length"
   venue: "The Journal of Organic Chemistry <strong>2026</strong>, 91, 24, 8312–8321"
   authors: "<strong>P. P. Lampkin</strong>, R. C. Roberts, B. Czeslawski, S. H. Gellman"
